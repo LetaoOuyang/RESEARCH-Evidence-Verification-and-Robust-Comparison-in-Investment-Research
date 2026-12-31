@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 776 294" role="img" aria-labelledby="name summary">
+<title id="name">How much regret remains after verification?</title>
+<desc id="summary">In the four-hour example, worst-case regret falls from 1.7 points to 1.4 by checking the largest swing or to 1.1 by checking three fields together.</desc>
+<style>
+  text { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; font-variant-numeric: tabular-nums }
+  .serif { font-family: Georgia, "Times New Roman", serif }
+  .sheet { fill: #f8f9fa }
+  .ink { fill: #33343b; color: #33343b }
+  .slate { fill: #48547c; color: #48547c }
+  .quiet { fill: #566177; color: #566177 }
+  .blue { fill: #749dd0; color: #749dd0 }
+  .soft { fill: #cfe7f8; color: #cfe7f8 }
+  .gray { fill: #aaa59f; color: #aaa59f }
+  .rail { fill: #d6deea; color: #d6deea }
+  .pale { fill: #e6edf6; color: #e6edf6 }
+  @media (prefers-color-scheme: dark) {
+    .sheet { fill: #171c26 }
+    .ink { fill: #f2f5fa; color: #f2f5fa }
+    .slate { fill: #cfe7f8; color: #cfe7f8 }
+    .quiet { fill: #b2bed2; color: #b2bed2 }
+    .blue { fill: #749dd0; color: #749dd0 }
+    .soft { fill: #48547c; color: #48547c }
+    .rail { fill: #3c465b; color: #3c465b }
+    .pale { fill: #293247; color: #293247 }
+  }
+</style>
+<rect width="776" height="294" rx="12" class="sheet"/>
+<text x="32" y="43" class="ink serif" font-size="29" font-weight="400" text-anchor="start">How much regret remains after verification?</text>
+<text x="33" y="74" class="quiet" font-size="18" font-weight="400" text-anchor="start">Worst-case regret in score points   ·   Four analyst hours available</text>
+<path d="M32 96L744 96" class="rail" fill="none" stroke="currentColor" stroke-width="1"/>
+<path d="M238 117L238 246" class="rail" fill="none" stroke="currentColor" stroke-width="1"/>
+<text x="238" y="274" class="quiet" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<path d="M341 117L341 246" class="rail" fill="none" stroke="currentColor" stroke-width="1"/>
+<text x="341" y="274" class="quiet" font-size="16" font-weight="400" text-anchor="middle">0.5</text>
+<path d="M444 117L444 246" class="rail" fill="none" stroke="currentColor" stroke-width="1"/>
+<text x="444" y="274" class="quiet" font-size="16" font-weight="400" text-anchor="middle">1</text>
+<path d="M547 117L547 246" class="rail" fill="none" stroke="currentColor" stroke-width="1"/>
+<text x="547" y="274" class="quiet" font-size="16" font-weight="400" text-anchor="middle">1.5</text>
+<path d="M650 117L650 246" class="rail" fill="none" stroke="currentColor" stroke-width="1"/>
+<text x="650" y="274" class="quiet" font-size="16" font-weight="400" text-anchor="middle">2</text>
+<text x="33" y="143" class="ink" font-size="19" font-weight="400" text-anchor="start">Before verification</text>
+<rect x="238" y="129" width="350.2" height="16" class="gray" rx="2"/>
+<text x="743" y="144" class="ink" font-size="22" font-weight="600" text-anchor="end">1.7</text>
+<text x="33" y="194" class="ink" font-size="19" font-weight="400" text-anchor="start">Largest swing first</text>
+<rect x="238" y="180" width="288.4" height="16" class="blue" rx="2"/>
+<text x="743" y="195" class="ink" font-size="22" font-weight="600" text-anchor="end">1.4</text>
+<text x="33" y="245" class="ink" font-size="19" font-weight="600" text-anchor="start">Three checks</text>
+<rect x="238" y="231" width="226.6" height="16" class="slate" rx="2"/>
+<text x="743" y="246" class="slate" font-size="22" font-weight="600" text-anchor="end">1.1</text>
+</svg>
