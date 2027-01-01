@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/cover.webp" alt="Cover: Evidence Verification and Robust Comparison in Investment Research" width="100%"></p>
+<p align="center"><picture><source media="(max-width: 645px), (min-width: 768px) and (max-width: 961px)" srcset="https://raw.githubusercontent.com/LetaoOuyang/RESEARCH-Evidence-Verification-and-Robust-Comparison-in-Investment-Research/main/assets/cover-mobile.webp"><img src="assets/cover.webp" alt="Cover: Evidence Verification and Robust Comparison in Investment Research" width="100%"></picture></p>
 
 # Evidence Verification and Robust Comparison in Investment Research
 
@@ -8,22 +8,13 @@
 
 In a [worked example](docs/derivations.md#d9-the-exact-plan-for-affine-scores), my verification plan cuts worst-case regret from 1.7 to **1.1 score points** in four analyst hours. Spending those four hours on the single most influential field leaves 1.4 points. Combining three smaller checks leaves **21% less regret**. Individually, each guarantees no improvement.
 
-<p><a name="research-map"></a><a href="https://theodore-ouyang-research-atlas.jiligualapiqiu.chatgpt.site/?study=investment-evidence" title="Explore this study in the Research Atlas"><img src="assets/readme/research-map.svg" alt="Which checks can change the decision? A common benchmark error moves both firms’ scores equally. Compare the firms together so the error cancels. Rechecking the top contributor removed no regret in the example. Measure how far each fact can move the gap. Two checks saved nothing alone. Together they saved 0.3 score points. Choose a set of checks within the time budget. Three smaller checks left 1.1 points of worst-case regret. The largest field alone left 1.4." width="100%" height="536" align="top"></a><br>
-<a href="https://theodore-ouyang-research-atlas.jiligualapiqiu.chatgpt.site/?study=investment-evidence&amp;step=R7#path" title="Trace the decision in the interactive atlas"><img src="assets/readme/atlas.svg" alt="Explore the interactive atlas · Choosing checks" width="100%" height="66" align="top"></a></p>
+<p><a name="research-map"></a><a href="https://theodore-ouyang-research-atlas.jiligualapiqiu.chatgpt.site/?study=investment-evidence" title="Explore this study in the Research Atlas"><picture><source media="(max-width: 645px), (min-width: 768px) and (max-width: 961px)" srcset="https://raw.githubusercontent.com/LetaoOuyang/RESEARCH-Evidence-Verification-and-Robust-Comparison-in-Investment-Research/main/assets/readme/research-map-mobile.svg"><img src="assets/readme/research-map.svg" alt="Which checks can change the decision? A common benchmark error moves both firms’ scores equally. Compare the firms together so the error cancels. Rechecking the top contributor removed no regret in the example. Measure how far each fact can move the gap. Two checks saved nothing alone. Together they saved 0.3 score points. Choose a set of checks within the time budget. Three smaller checks left 1.1 points of worst-case regret. The largest field alone left 1.4." width="100%" align="top"></picture></a><br>
+<a href="https://theodore-ouyang-research-atlas.jiligualapiqiu.chatgpt.site/?study=investment-evidence&amp;step=R7#path" title="Trace the decision in the interactive atlas"><img src="assets/readme/atlas.svg" alt="Explore the interactive atlas · Choosing checks" width="54%" height="66" align="top"></a><a href="#argument-network" title="Full research map · 36 steps and 37 connections"><img src="assets/readme/outline.svg" alt="Full research map · 36 steps and 37 connections" width="46%" height="66" align="top"></a></p>
 
 <details>
 <summary>How can two checks be worth zero alone and 0.3 together?</summary>
 
 In my worked example, checking either the second or the third field alone guarantees no reduction in worst-case regret. Checking both cuts it by **0.3 points**. I compare sets of checks that fit the analyst’s four-hour budget. A ranking of individual fields would miss that pair.
-
-</details>
-
-<details>
-<summary>Full research map · 36 steps and 37 connections</summary>
-
-<p><a href="assets/route.webp"><img src="assets/route.webp" alt="Which checks can change the decision? The full network links 36 steps of the argument. The accompanying research notes explain each connection." width="100%"></a></p>
-
-[Read the reasoning behind each connection](docs/research-route.md)
 
 </details>
 
@@ -54,6 +45,10 @@ I also report [how many simultaneous misstatements a ranking survives](docs/deri
 ## How the argument was built
 
 The [research route](docs/research-route.md) traces how shared errors shaped the comparison bounds and how complementary checks led to a budgeted plan. The [literature review](docs/literature.md) places the work alongside research on model multiplicity, robust optimization and minimax regret. The [bibliography](docs/bibliography.md) lists 172 sources.
+
+<p><a name="argument-network"></a><a href="assets/route.webp"><picture><source media="(max-width: 645px), (min-width: 768px) and (max-width: 961px)" srcset="https://raw.githubusercontent.com/LetaoOuyang/RESEARCH-Evidence-Verification-and-Robust-Comparison-in-Investment-Research/main/assets/readme/network.svg"><img src="assets/route.webp" alt="Which checks can change the decision? The full network links 36 steps of the argument. The accompanying research notes explain each connection." width="100%"></picture></a></p>
+
+[Read the reasoning behind each connection](docs/research-route.md) · [Explore the interactive map](https://theodore-ouyang-research-atlas.jiligualapiqiu.chatgpt.site/?study=investment-evidence&view=map#path)
 
 ## From operating reports to rankings
 
