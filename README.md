@@ -2,13 +2,22 @@
 
 # Evidence Verification and Robust Comparison in Investment Research
 
-**Letao (Theodore) Ouyang** · Researcher · Duke University × Leading Global Alternative Asset Manager · September 2023 – September 2026
+**Letao (Theodore) Ouyang** · Researcher · Duke University × Leading Global Alternative Asset Manager · September 2023 – September 2026
 
-[Article](manuscript/evidence-verification-and-robust-comparison-in-investment-research.md) · [PDF](paper/paper.pdf) · [Reproduce](reproduce/README.md) · [Code](reproduce/run_all.py) · [Results](reproduce/results.md)
+<p><a href="manuscript/evidence-verification-and-robust-comparison-in-investment-research.md" title="Article"><img src="assets/readme/article.svg" alt="Article" width="20%" height="48" align="top"></a><a href="paper/paper.pdf" title="PDF"><img src="assets/readme/pdf.svg" alt="PDF" width="14%" height="48" align="top"></a><a href="reproduce/README.md" title="Reproduce"><img src="assets/readme/reproduce.svg" alt="Reproduce" width="27%" height="48" align="top"></a><a href="reproduce/run_all.py" title="Code"><img src="assets/readme/code.svg" alt="Code" width="17%" height="48" align="top"></a><a href="reproduce/results.md" title="Results"><img src="assets/readme/results.svg" alt="Results" width="22%" height="48" align="top"></a></p>
 
 In a [worked example](docs/derivations.md#d9-the-exact-plan-for-affine-scores), my verification plan cuts worst-case regret from 1.7 to **1.1 score points** in four analyst hours. Spending those four hours on the single most influential field leaves 1.4 points. Combining three smaller checks leaves **21% less regret**. Individually, each guarantees no improvement.
 
-<p align="center"><a href="reproduce/verification_plan.py"><img src="assets/verification-plan.svg" alt="In the four-hour example, worst-case regret falls from 1.7 points to 1.4 by checking the largest swing or to 1.1 by checking three fields together." width="100%"></a></p>
+<p><a name="research-map"></a><a href="docs/research-route.md" title="Follow the complete argument"><img src="assets/readme/research-map.svg" alt="Which checks can change the decision? A common benchmark error moves both firms’ scores equally. Compare the firms together so the error cancels. Rechecking the top contributor removed no regret in the example. Measure how far each fact can move the gap. Two checks saved nothing alone. Together they saved 0.3 score points. Choose a set of checks within the time budget. Three smaller checks left 1.1 points of worst-case regret. The largest field alone left 1.4." width="100%" height="536" align="top"></a></p>
+
+<details>
+<summary>Full research map · 36 steps and 37 connections</summary>
+
+<p><a href="assets/route.webp"><img src="assets/route.webp" alt="Which checks can change the decision? The full network links 36 steps of the argument. The accompanying research notes explain each connection." width="100%"></a></p>
+
+[Read the reasoning behind each connection](docs/research-route.md)
+
+</details>
 
 ## Which facts are worth checking?
 
@@ -23,6 +32,8 @@ R_J = \max\{0,\ h - \max(s_J, |m|)\}.
 ```
 
 Verification removes uncertainty, but what it reveals can narrow the lead by just as much. Only swing beyond the absolute margin guarantees an improvement. In the four-hour example, swings of 0.5, 0.4 and 0.3 together clear a 0.6-point margin. Maximizing the swing removed within budget gives a knapsack problem.
+
+<p align="center"><a href="reproduce/verification_plan.py"><img src="assets/verification-plan.svg" alt="In the four-hour example, worst-case regret falls from 1.7 points to 1.4 by checking the largest swing or to 1.1 by checking three fields together." width="100%"></a></p>
 
 ## Which rankings does the evidence support?
 
@@ -42,12 +53,19 @@ I implemented the framework through a Duke University collaboration with a leadi
 
 The [48 checks](reproduce/results.md) reconstruct five examples from public inputs. The partner’s identity, data and operating figures are covered by a nondisclosure agreement.
 
-[Common bias and when to stop collecting](docs/derivations.md#d2-common-bias-the-bias-aware-interval-and-when-to-stop-collecting) · [Derivations](docs/derivations.md) · [Route diagram](assets/route.webp) · [Design notes](docs/design-notes.md)
+<details>
+<summary>Proofs and design notes</summary>
+
+- [Common bias and when to stop collecting](docs/derivations.md#d2-common-bias-the-bias-aware-interval-and-when-to-stop-collecting)
+- [Derivations](docs/derivations.md)
+- [Design notes](docs/design-notes.md)
+
+</details>
 
 ## Citation
 
-Letao (Theodore) Ouyang, *Evidence Verification and Robust Comparison in Investment Research* (Duke University, 2026), <https://www.theodoreoy.com/experience/evidence-verification-and-robust-comparison-in-investment-research/>. See [CITATION.cff](CITATION.cff).
+Letao (Theodore) Ouyang, [*Evidence Verification and Robust Comparison in Investment Research*](https://www.theodoreoy.com/experience/evidence-verification-and-robust-comparison-in-investment-research/) (Duke University, 2026). See [CITATION.cff](CITATION.cff).
 
-[theodore.oy2025@gmail.com](mailto:theodore.oy2025@gmail.com) · [10@alumni.duke.edu](mailto:10@alumni.duke.edu)
+<p align="center"><sub><a href="mailto:theodore.oy2025@gmail.com">theodore.oy2025@gmail.com</a> · <a href="mailto:10@alumni.duke.edu">10@alumni.duke.edu</a></sub></p>
 
 © Letao (Theodore) Ouyang. All rights reserved.

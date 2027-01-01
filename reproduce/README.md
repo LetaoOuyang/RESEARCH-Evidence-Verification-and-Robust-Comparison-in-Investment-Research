@@ -1,6 +1,6 @@
 # Reproduce the worked examples
 
-[Article](../manuscript/evidence-verification-and-robust-comparison-in-investment-research.md) · [PDF](../paper/paper.pdf) · [Generated results](results.md) · [Derivations D1–D10](../docs/derivations.md)
+<p><a href="../manuscript/evidence-verification-and-robust-comparison-in-investment-research.md" title="Article"><img src="../assets/readme/guide/article.svg" alt="Article" width="23%" height="42" align="top"></a><a href="../paper/paper.pdf" title="PDF"><img src="../assets/readme/guide/pdf.svg" alt="PDF" width="16%" height="42" align="top"></a><a href="results.md" title="Generated results"><img src="../assets/readme/guide/results.svg" alt="Generated results" width="27%" height="42" align="top"></a><a href="../docs/derivations.md" title="Derivations D1–D10"><img src="../assets/readme/guide/proofs.svg" alt="Derivations D1–D10" width="34%" height="42" align="top"></a></p>
 
 The [published report](results.md) records **48 of 48 checks passing** across the five worked examples and the supporting calculations. Run the following command from the repository root with Python 3.12 or later. Only the standard library is required.
 
