@@ -8,7 +8,15 @@
 
 In a [worked example](docs/derivations.md#d9-the-exact-plan-for-affine-scores), my verification plan cuts worst-case regret from 1.7 to **1.1 score points** in four analyst hours. Spending those four hours on the single most influential field leaves 1.4 points. Combining three smaller checks leaves **21% less regret**. Individually, each guarantees no improvement.
 
-<p><a name="research-map"></a><a href="docs/research-route.md" title="Follow the complete argument"><img src="assets/readme/research-map.svg" alt="Which checks can change the decision? A common benchmark error moves both firms’ scores equally. Compare the firms together so the error cancels. Rechecking the top contributor removed no regret in the example. Measure how far each fact can move the gap. Two checks saved nothing alone. Together they saved 0.3 score points. Choose a set of checks within the time budget. Three smaller checks left 1.1 points of worst-case regret. The largest field alone left 1.4." width="100%" height="536" align="top"></a></p>
+<p><a name="research-map"></a><a href="https://theodore-ouyang-research-atlas.jiligualapiqiu.chatgpt.site/?study=investment-evidence" title="Explore this study in the Research Atlas"><img src="assets/readme/research-map.svg" alt="Which checks can change the decision? A common benchmark error moves both firms’ scores equally. Compare the firms together so the error cancels. Rechecking the top contributor removed no regret in the example. Measure how far each fact can move the gap. Two checks saved nothing alone. Together they saved 0.3 score points. Choose a set of checks within the time budget. Three smaller checks left 1.1 points of worst-case regret. The largest field alone left 1.4." width="100%" height="536" align="top"></a><br>
+<a href="https://theodore-ouyang-research-atlas.jiligualapiqiu.chatgpt.site/?study=investment-evidence&amp;step=R7#path" title="Trace the decision in the interactive atlas"><img src="assets/readme/atlas.svg" alt="Explore the interactive atlas · Choosing checks" width="100%" height="66" align="top"></a></p>
+
+<details>
+<summary>How can two checks be worth zero alone and 0.3 together?</summary>
+
+In my worked example, checking either the second or the third field alone guarantees no reduction in worst-case regret. Checking both cuts it by **0.3 points**. I compare sets of checks that fit the analyst’s four-hour budget. A ranking of individual fields would miss that pair.
+
+</details>
 
 <details>
 <summary>Full research map · 36 steps and 37 connections</summary>
